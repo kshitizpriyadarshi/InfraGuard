@@ -1,0 +1,3 @@
+,Accuracy,Precision,Recall,F1,CV_Accuracy
+LogisticRegression,0.995,0.0,0.0,0.0,0.9887499999999999
+RandomForest,1.0,1.0,1.0,1.0,0.99875
